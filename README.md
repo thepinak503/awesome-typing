@@ -234,6 +234,7 @@ Each finger is responsible for a specific set of keys. This "zone" approach ensu
 | [**GS Typing Tutor**](https://www.typingstar.com) | Supports QWERTY and Dvorak layouts; clean and simple interface. | Free/Paid |
 | [**TouchTyper**](https://touch-typer.kochie.io/) | Clean and modern typing tutor. | Free |
 | **Soni Typing Tutor** | Popular desktop typing software; widely used for government exam preparation. | Free/Paid |
+| [**Monkeytype Offline**](https://github.com/Morteza-NW/monkeytype-offline) | Offline desktop edition of Monkeytype: all typing modes, themes, and stats saved locally, with no account or internet needed. | Free |
 
 ---
 
