@@ -144,6 +144,7 @@ Each finger is responsible for a specific set of keys. This "zone" approach ensu
 | [**typing.academy**](https://typing.academy) | Structured lessons with visual keyboard guide; create custom lessons as a registered user. | ✅ |
 | [**Keyhero**](https://www.keyhero.com) | Typing tests with famous quotes; global leaderboards and detailed stats. | ✅ |
 | [**TypeTest.io**](https://typetest.io) | Clean, modern typing test with multiple time modes. | ✅ |
+| [**ArabicTyper**](https://www.arabictyper.com/) | Arabic typing practice on real words with diacritics, with audio and an on-screen Arabic keyboard. | ✅ |
 
 ---
 
